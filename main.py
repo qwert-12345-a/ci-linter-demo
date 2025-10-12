@@ -7,3 +7,4 @@ def calculate_sum(a, b):
 
 if __name__ == "__main__":
     calculate_sum(5, 10)
+ 
