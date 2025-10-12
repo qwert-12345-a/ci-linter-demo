@@ -20,8 +20,11 @@ jobs:
         python -m pip install --upgrade pip
         pip install -r requirements.txt
         
-    - name: Run flake8
+    - name: Run flake8 (Linter检查)
       run: flake8 --count --show-source --statistics
       
-    - name: Run unit tests
-      run: pytest
+    - name: Run pytest (单元测试)
+      run: |
+        # 设置Python路径为当前工作目录
+        cd $GITHUB_WORKSPACE
+        python -m pytest tests/ -v
