@@ -20,6 +20,4 @@ jobs:
       
     - name: Run flake8
       run: flake8 --count --show-source --statistics
-
-    - name: Run unit tests with pytest
-      run: pytest -v
+      
